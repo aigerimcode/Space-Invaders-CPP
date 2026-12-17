@@ -8,7 +8,7 @@ This project is a C++ implementation inspired by the original Space Invaders arc
 
 The project uses the SFML multimedia library for graphics, audio and input handling. Its initial development was supported by SFML learning tutorials, and the game was extended with additional gameplay mechanics, visual elements, sound effects and user interface features.
 
-ChatGPT was used as a programming assistant for implementation support and debugging.
+
 
 ## Features
 

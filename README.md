@@ -2,13 +2,34 @@
 
 A recreation of the classic **Space Invaders (1978)** arcade game, developed in C++ using SFML as a university project.
 
+## 🎮 Download & Play
+
+Want to try the game yourself?
+
+### ⬇️ [Download Space Invaders for Windows](https://github.com/aigerimcode/Space-Invaders-CPP/releases/download/v1.0/SpaceInvaders-Windows.zip)
+
+## 🌐 Website
+
+Visit the official Space Invaders project website:
+
+[Play Space Invaders – Project Website](https://aigerimcode.github.io/Space-Invaders-CPP/)
+
+### How to Play
+
+1. Download the ZIP file using the link above.
+2. Extract the downloaded ZIP file.
+3. Open the extracted `Release` folder.
+4. Double-click `SFMLExample.exe` to start the game.
+
+**No Visual Studio or separate SFML installation is required.**
+
+Alternatively, you can explore the source code and build the project yourself using the instructions below.
+
 ## About the Project
 
 This project is a C++ implementation inspired by the original Space Invaders arcade game. It was developed as a university project to practice object-oriented programming, game development and software design principles.
 
 The project uses the SFML multimedia library for graphics, audio and input handling. Its initial development was supported by SFML learning tutorials, and the game was extended with additional gameplay mechanics, visual elements, sound effects and user interface features.
-
-
 
 ## Features
 

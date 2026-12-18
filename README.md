@@ -6,7 +6,7 @@ A recreation of the classic **Space Invaders (1978)** arcade game, developed in 
 
 Want to try the game yourself?
 
-### ⬇️ [Download Space Invaders for Windows](https://github.com/aigerimcode/Space-Invaders-CPP/releases/download/v1.0/SpaceInvaders-Windows.zip)
+⬇️ [Download Space Invaders for Windows](https://github.com/aigerimcode/Space-Invaders-CPP/releases/download/v1.0/SpaceInvaders-Windows.zip)
 
 ## 🌐 Website
 
